@@ -1,5 +1,5 @@
 ## Story Map
-![](https://user-images.githubusercontent.com/53071155/135774384-ff091cab-720d-49ec-bbc3-a1386dafd4fc.png)
+![](https://user-images.githubusercontent.com/67719895/135775421-787c4c6c-ea8d-4800-9827-9bd23ac9e77d.jpeg)
 
 ## Engine Architecture Components and Dependencies
 * Front End
