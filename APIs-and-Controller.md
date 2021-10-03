@@ -11,4 +11,4 @@
 **Recipe Recommender API**
 - used in the Recipe Recommender portion of the app.
 - get request will contain ingredients desired to be included (can also specify which ingredients are necessary to be included, and which are optional but desired)
-- will return recipes from database containing said ingredients
+- will return recipes from WhatsCooking recipe database containing said ingredients
