@@ -3,7 +3,7 @@
 
 ### [Model and Engine](https://github.com/florahon/441-featurenotabug/wiki/Model-and-Engine)
 
-### [APIs and Controller](https://github.com/florahon/441-featurenotabug/wiki/Model-and-Engine)
+### [APIs and Controller](https://github.com/florahon/441-featurenotabug/wiki/APIs-and-Controller)
 
 ### [View UI/UX](https://github.com/florahon/441-featurenotabug/wiki/View-UI-UX)
 
