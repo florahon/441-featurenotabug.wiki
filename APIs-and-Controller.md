@@ -1,10 +1,10 @@
 **getInventory endpoint**
-- used for the general inventory features of the app.
+- used for the general inventory features of the app
 - fetches all grocery inventory items in database
 - will return items as JSON objects containing information on name, type of object, category, expiration date, input date, quantity
 
 **postInventory endpoint**
-- used for the general inventory features of the app.
+- used for the general inventory features of the app
 - can add a grocery item to the database
 - fill out fields for name, object type, category, expiration date, input date, quantity
 
