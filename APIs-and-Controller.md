@@ -1,3 +1,5 @@
+Documentation of frontend-to-backend API endpoints
+
 **getInventory endpoint**
 - used for the general inventory features of the app
 - fetches all grocery inventory items in database
