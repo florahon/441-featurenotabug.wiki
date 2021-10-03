@@ -1,1 +1,1 @@
-Sample text
+## 3rd Party Dependencies
