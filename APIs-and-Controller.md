@@ -14,3 +14,9 @@ Documentation of frontend-to-backend API endpoints
 - used in the Recipe Recommender portion of the app.
 - get request will contain ingredients desired to be included (can also specify which ingredients are necessary to be included, and which are optional but desired)
 - will return recipes from WhatsCooking recipe database containing said ingredients
+
+**Pantry Scan API**
+
+* allows user to take photo of pantry and submit to backend
+* backend handles scanning the image for items through Google Cloud Vision API
+* contents can then be added to the user's inventory from the backend
