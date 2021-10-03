@@ -16,7 +16,11 @@ Documentation of frontend-to-backend API endpoints
 - will return recipes from WhatsCooking recipe database containing said ingredients
 
 **Pantry Scan API**
-
 * allows user to take photo of pantry and submit to backend
 * backend handles scanning the image for items through Google Cloud Vision API
+* contents can then be added to the user's inventory from the backend
+
+**Receipt Scan API**
+* allows user to take photo of receipt and submit to backend
+* backend handles scanning the image for items through Tesseract API
 * contents can then be added to the user's inventory from the backend
