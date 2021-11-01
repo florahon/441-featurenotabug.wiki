@@ -9,9 +9,9 @@
 ## Adding Items
 ![Missing](https://user-images.githubusercontent.com/53071155/139609956-49c08404-1b43-4dbc-ae4c-fce0305beda7.png)
 * User given multiple options for which method to use to add new items including:
-* * Receipt Scanning (language processing)
-* * Individual Item Scanning (image recognition)
-* * Manually entering information
+   * Receipt Scanning (language processing)
+   * Individual Item Scanning (image recognition)
+   * Manually entering information
 
 ### Receipt Scanning (see above image)
 * After clicking "scan receipt," camera will pop up and user can take picture of their receipt
@@ -30,16 +30,16 @@
 ![Missing](https://user-images.githubusercontent.com/53071155/139610045-228d66cb-1d29-4aed-a59b-ea9332b8a7d0.png)
 * A user can edit any grocery item via clicking in their current inventory list, or when scanning in new items via receipt or image recognition of individual item pictures
 * The "edit item" window pops up, where the user can click on any field to edit information, including:
- * Image of item
- * Name of item
- * Expiration Date
-  * Suggested/automatically calculated expiry date will be input when adding new items, but user can replace manually
-* * Quantity
-* * Additional user notes
+   * Image of item
+   * Name of item
+   * Expiration Date
+      * Suggested/automatically calculated expiry date will be input when adding new items, but user can replace manually
+   * Quantity
+   * Additional user notes
 
 ## Recipe Finder
 ![Missing](https://user-images.githubusercontent.com/53071155/139610107-826e192b-42d8-4902-a320-34027e5fabe2.png)
 * When clicking on the "recipe finder" tab, the user is given two options as to how they want to select which items to find recipes for.
-* * Take a photo of selected ingredients (image recognition with multiple items in one photo)
-* * Selecting ingredients from current in-app inventory list
+   * Take a photo of selected ingredients (image recognition with multiple items in one photo)
+   * Selecting ingredients from current in-app inventory list
 
