@@ -55,6 +55,7 @@
    * Screen will pop up showing which items were processed/recognized from the photo
    * User can add or remove any items that were processed incorrectly
    * When clicking "done", user will be taken to a list of recipes found containing desired ingredients
+
 ![Missing](https://user-images.githubusercontent.com/53071155/139616659-718ad88c-e130-4f44-905f-a948260db8d9.png)
 ### Inventory selection method:
 
