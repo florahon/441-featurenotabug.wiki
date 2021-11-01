@@ -30,10 +30,10 @@
 ![Missing](https://user-images.githubusercontent.com/53071155/139610045-228d66cb-1d29-4aed-a59b-ea9332b8a7d0.png)
 * A user can edit any grocery item via clicking in their current inventory list, or when scanning in new items via receipt or image recognition of individual item pictures
 * The "edit item" window pops up, where the user can click on any field to edit information, including:
-* * Image of item
-* * Name of item
-* * Expiration Date
-* * * Suggested/automatically calculated expiry date will be input when adding new items, but user can replace manually
+ * Image of item
+ * Name of item
+ * Expiration Date
+  * Suggested/automatically calculated expiry date will be input when adding new items, but user can replace manually
 * * Quantity
 * * Additional user notes
 
