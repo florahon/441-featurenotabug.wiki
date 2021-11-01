@@ -4,6 +4,7 @@
 * Each listed item displays expiration date and name of item
 * Ability to click on each item in order to view details and edit / delete
 * (+) button on upper right allows user to quickly add new items to inventory
+* Users can swipe left on an item to delete it
 
 
 ## Adding Items
@@ -36,6 +37,7 @@
       * Suggested/automatically calculated expiry date will be input when adding new items, but user can replace manually
    * Quantity
    * Additional user notes
+* Additionally, there is a delete button that users can press to delete a selected item
 
 ## Recipe Finder
 ![Missing](https://user-images.githubusercontent.com/53071155/139610107-826e192b-42d8-4902-a320-34027e5fabe2.png)
