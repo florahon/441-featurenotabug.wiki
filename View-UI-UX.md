@@ -43,3 +43,18 @@
    * Take a photo of selected ingredients (image recognition with multiple items in one photo)
    * Selecting ingredients from current in-app inventory list
 
+* Taking a photo / ingredient image recognition method:
+   * When clicking "take a photo", user's phone camera will pop up
+   * User can lay out all items they want to use, and take a picture
+   * Screen will pop up showing which items were processed/recognized from the photo
+   * User can add or remove any items that were processed incorrectly
+   * When clicking "done", user will be taken to a list of recipes found containing desired ingredients
+
+* Inventory selection method:
+   * When clicking "select ingredients", the user is taken to a modified view of their inventory list, with checkboxes next to each item
+   * User can select via checkboxes which items they want to find recipes containing
+   * When clicking "done", the user is taken to a page with recipes found
+   * User can click on any recipe titles in the list to view them in full detail
+
+
+
