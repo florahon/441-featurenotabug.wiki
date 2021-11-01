@@ -3,7 +3,7 @@
 * Items are split into different food type / storage categories
 * Each listed item displays expiration date and name of item
 * Ability to click on each item in order to view details and edit / delete
-* (+) button on upper right allows user to quickly add new items to inventory
+* (+) button on upper right allows user to quickly add new items to inventory. This was highly praised by usability testers.
 * Users can swipe left on an item to delete it
 
 
@@ -39,7 +39,7 @@
       * Suggested/automatically calculated expiry date will be input when adding new items, but user can replace manually
    * Quantity
    * Additional user notes
-* Additionally, there is a delete button that users can press to delete a selected item
+* Additionally, there is a delete button that users can press to delete a selected item. This was a major pain point in the usability tests, and we decided to add this to make deletion of an object much easier.
 
 ## Recipe Finder
 ![Missing](https://user-images.githubusercontent.com/53071155/139616648-aa479ac7-6524-40d9-9802-26b789227ee3.png)
@@ -54,16 +54,17 @@
    * User can lay out all items they want to use, and take a picture
    * Screen will pop up showing which items were processed/recognized from the photo
    * User can add or remove any items that were processed incorrectly
-   * When clicking "done", user will be taken to a list of recipes found containing desired ingredients
+   * When clicking "done", user will be taken to a list of recipes found containing desired ingredients.
 
 ![Missing](https://user-images.githubusercontent.com/53071155/139616659-718ad88c-e130-4f44-905f-a948260db8d9.png)
 ### Inventory selection method:
 
 ![Missing](https://user-images.githubusercontent.com/53071155/139616738-e30bf954-c2c6-46e6-b2a0-fd8c9ae4fe99.png)
-   * When clicking "select ingredients", the user is taken to a modified view of their inventory list, with checkboxes next to each item
+   * When clicking "select ingredients", the user is taken to a modified view of their inventory list, with checkboxes next to each item. Many of the usability testers used this feature for performing inventory and recipe selection tasks. 
    * User can select via checkboxes which items they want to find recipes containing
    * When clicking "done", the user is taken to a page with recipes found
    * User can click on any recipe titles in the list to view them in full detail
+
 
 
 
