@@ -28,10 +28,15 @@ Documentation of frontend-to-backend API endpoints
 ## API Routes
 
 **GET /users/<user_url_slug>/getinventory/**
- - retrieves the inventory for a specific user
- - returns users inventory items ordered by date
+ * retrieves the inventory for a specific user
+ * returns users inventory items ordered by date
 
 **POST /addinventory/**
- - adds item to inventory
- - fields:
+ * adds item to inventory
+ * fields:
+      * name - name of the item
+      * category - type of food item (vegetable, fruit, etc.)
+      * expiration - date the item expires
+      * quantity - quantity of the item
+      * image (optional) - image of the item
  
