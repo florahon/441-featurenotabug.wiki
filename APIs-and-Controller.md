@@ -55,7 +55,7 @@ Documentation of frontend-to-backend API endpoints
       * expiration - updated expiration date of the item
       * quantity - updated quantity of the item
 
-**GET getrecipes/**
+**GET /getrecipes/**
  * Determines recipes for a given set of ingredients
  * request fields:
       * ingredients: list of ingredients to be used in the recipe
@@ -63,24 +63,28 @@ Documentation of frontend-to-backend API endpoints
       * recipe:
            * "0": "name of recipe 0"
            * "1": "name of recipe 1"
+           * etc.
       * ingredients:
            * "0": "ingredients of recipe 0 in CSV format"
            * "1": "ingredients of recipe 0 in CSV format"
+           * etc.
       * score:
            * "0": "recommendation score of recipe 0"
            * "1": "recommendation score of recipe 1"
+           * etc.
       * url:
            * "0": "URL for recipe 0"
            * "1": "URL for recipe 1"
+           * etc.
 
-**GET scanreceipt/**
+**GET /scanreceipt/**
  * Scans receipt using OCR to determine items the user has bought
  * request fields:
       * image - contains the receipt image to be scanned
  * response fields:
       * items - contains a list of the items obtained from the receipt scan
 
-**GET scanimage/**
+**GET /scanimage/**
  * Scans image to determine items the user has bought
  * request fields:
       * image - contains the image to be scanned
