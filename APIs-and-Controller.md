@@ -25,11 +25,13 @@ Documentation of frontend-to-backend API endpoints
 * backend handles scanning the image for items through Tesseract API
 * contents can then be added to the user's inventory from the backend
 
+## API Routes
+
 **GET /users/<user_url_slug>/getinventory/**
  - retrieves the inventory for a specific user
  - returns users inventory items ordered by date
 
-** POST /addinventory/ **
+**POST /addinventory/**
  - adds item to inventory
  - fields:
  
