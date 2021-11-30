@@ -1,8 +1,9 @@
-#  Team Members #
-Akash Agrawal Bejarano,
-Flora Hon,
-Sidney Meade,
-Joseph Oleszczak,
-Gabriel Severance
+**Gabriel Severance**
 
-# Contributions #
+**Sidney Meade**
+
+**Flora Hon**
+
+**Joseph Oleszczak**
+
+••Akash Bejarano**
