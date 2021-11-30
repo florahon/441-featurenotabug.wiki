@@ -1,11 +1,11 @@
 ## API Routes
 
-**GET /users/getinventory/**
+**GET [/users/getinventory/](https://github.com/florahon/441-featurenotabug/blob/1dc8bc3e2bd749a2b7e7dfe0393c1d0978a2f2a1/fridgeview/app/views.py#L30)**
  * retrieves the inventory for a specific user
  * returns all inventory items ordered by date
  * contains item information such as object type, category, expiration date, input date, and quantity
 
-**POST /addinventory/**
+**POST [/additem/](https://github.com/florahon/441-featurenotabug/blob/1dc8bc3e2bd749a2b7e7dfe0393c1d0978a2f2a1/fridgeview/app/views.py#L54)**
  * adds a grocery item to inventory
  * request fields:
       * name - name of the item
@@ -14,13 +14,13 @@
       * quantity - quantity of the item
       * image (optional) - image of the item
 
-**POST /removeitem/**
+**POST [/removeitem/](https://github.com/florahon/441-featurenotabug/blob/1dc8bc3e2bd749a2b7e7dfe0393c1d0978a2f2a1/fridgeview/app/views.py#L90)**
  * removes specific item from inventory by name and date added
  * request fields:
        * name - name of the item
        * dateadded - date that the item was added to the database
 
-**POST /updateitem/**
+**POST [/updateitem/](https://github.com/florahon/441-featurenotabug/blob/1dc8bc3e2bd749a2b7e7dfe0393c1d0978a2f2a1/fridgeview/app/views.py#L113)**
  * update specific item in inventory
  * request fields:
       * name - updated name of the item
@@ -29,7 +29,7 @@
       * expiration - updated expiration date of the item
       * quantity - updated quantity of the item
 
-**GET /getrecipes/**
+**GET [/getrecipes/](https://github.com/florahon/441-featurenotabug/blob/1dc8bc3e2bd749a2b7e7dfe0393c1d0978a2f2a1/fridgeview/app/views.py#L140)**
  * determines recipes for a given set of ingredients
  * utilizes What's Cooking recipe recommendation system, passes ingredients into send_recs function to find recipes
  * request fields:
@@ -52,7 +52,7 @@
            * "1": "URL for recipe 1"
            * etc.
 
-**GET /scanreceipt/**
+**GET [/scanreceipt/](https://github.com/florahon/441-featurenotabug/blob/1dc8bc3e2bd749a2b7e7dfe0393c1d0978a2f2a1/fridgeview/app/views.py#L161)**
  * scans receipt using OCR to determine items the user has bought
  * uses pytesseract image_to_string function to analyze words from receipt
  * prunes non-food items by checking results with WordNet food names list
@@ -61,7 +61,7 @@
  * response fields:
       * items - contains a list of the items obtained from the receipt scan
 
-**GET /scanimage/**
+**GET [/scanimage/](https://github.com/florahon/441-featurenotabug/blob/1dc8bc3e2bd749a2b7e7dfe0393c1d0978a2f2a1/fridgeview/app/views.py#L217)**
  * scans image to determine items the user has bought
  * uses Google Cloud Vision ImageAnnotatorClient to detect item
  * prunes non-food items caught in image by checking results with WordNet food names list
