@@ -30,7 +30,8 @@
       * quantity - updated quantity of the item
 
 **GET /getrecipes/**
- * Determines recipes for a given set of ingredients
+ * determines recipes for a given set of ingredients
+ * utilizes What's Cooking recipe recommendation system, passes ingredients into send_recs function to find recipes
  * request fields:
       * ingredients: list of ingredients to be used in the recipe
  * response fields:
@@ -52,14 +53,18 @@
            * etc.
 
 **GET /scanreceipt/**
- * Scans receipt using OCR to determine items the user has bought
+ * scans receipt using OCR to determine items the user has bought
+ * uses pytesseract image_to_string function to analyze words from receipt
+ * prunes non-food items by checking results with WordNet food names list
  * request fields:
       * image - contains the receipt image to be scanned
  * response fields:
       * items - contains a list of the items obtained from the receipt scan
 
 **GET /scanimage/**
- * Scans image to determine items the user has bought
+ * scans image to determine items the user has bought
+ * uses Google Cloud Vision ImageAnnotatorClient to detect item
+ * prunes non-food items caught in image by checking results with WordNet food names list
  * request fields:
       * image - contains the image to be scanned
  * response fields:
