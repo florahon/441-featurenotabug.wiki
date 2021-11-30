@@ -1,13 +1,13 @@
-## Story Map
+### Story Map
 ![](https://user-images.githubusercontent.com/67719895/135775421-787c4c6c-ea8d-4800-9827-9bd23ac9e77d.jpeg)
 
-## Engine Architecture Components and Dependencies
+### Engine Architecture Components and Dependencies
 * Front End
 * Master
-* Inventory Database
-* Whatscooking Recipe Database
 * Inventory Handler
+* Inventory Database
 * Recipe Recommender Handler
+* Whatscooking Recipe Database
 * Image Scan Handler
 * Receipt Scan Handler
 * Recipe Recommender API
