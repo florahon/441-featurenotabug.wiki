@@ -6,4 +6,4 @@
 
 **Joseph Oleszczak**
 
-••Akash Bejarano**
+**Akash Bejarano**
