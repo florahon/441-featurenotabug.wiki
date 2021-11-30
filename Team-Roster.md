@@ -1,15 +1,14 @@
 ## **Sidney Meade**
-
+Partook in initial research and documentation for SDKs to be used throughout the course of the project, completed image recognition through the google vision app for recipe recommendations and adding items to the main inventory, created and trained a recipe recommender with a smaller dataset with self populated information, completed receipt scanner functionality on the backend.
 
 ## **Flora Hon**
-Set up the backend server AWS instance, set up installations (both web server and project environment), created database tables, virtual environment, and helped with pruning labels for image recognition.
-
+Formulated and updated user interface designs, set up the backend server AWS instance, set up installations (both web server and project environment), created database tables, virtual environment, API routes and documentation.
 
 ## **Joseph Oleszczak**
-Worked with storyboard to create frontend 
+Worked with storyboard to create frontend user interface, created views and frontend functionality for grocery list page, add and delete functionality on inventory page, menu task bar with different landing pages, inventory view for recipe recommendations, etc (I know you added more i just cant think of it rn lol)
 
 ## **Gabriel Severance**
-Came up with the idea for fridgeview, worked on design app concept and UI features, researched components for the receipt scanner on the backend, and helped with the inventory view for recipe recommendations.
+Proposed the idea for fridgeview, worked on app concept and design for UI features, researched language processing solutions for the receipt scanner on the backend, and helped with the inventory view for recipe recommendations.
 
 ## **Akash Bejarano**
-Worked on push notification functionality that corresponds with the suggested averaged expiration dates for items in the inventory.
+Completed push notification functionality that corresponds with the suggested averaged expiration dates for items in the inventory, as well as camera access for future receipt scanning and image recognition.
