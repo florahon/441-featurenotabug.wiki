@@ -1,20 +1,20 @@
 # Story Map
 ![](https://user-images.githubusercontent.com/67719895/135775421-787c4c6c-ea8d-4800-9827-9bd23ac9e77d.jpeg)
 
-# Engine Architecture Components and Dependencies
-* Front End
-* Master
-* Inventory Handler
-* Inventory Database
-* Recipe Recommender Handler
-* Whatscooking Recipe Database
-* Image Scan Handler
-* Receipt Scan Handler
-* Recipe Recommender API
-* Google Cloud Vision API
-* Tesseract API
-
-The front-end will be implemented using Swift. The back end blocks, which are presented in the Engine Architecture flow diagram below will be implemented using Flask. Included in these are the Inventory Handler, the Recipe Recommender Helper, the Image Scan handler, and the Receipt Scan Handler. We will be using two 3rd party APIs: The Tesseract and Google Cloud Vision APIs. Finally, we will be developing the Recipe Recommender API using the scikit-learn and numpy libraries.
-
-# Engine Architecture Flow
+# Engine Architecture
 ![](https://user-images.githubusercontent.com/53071155/135774575-1dadb41a-1902-43f1-8ac5-f468a84593b8.png)
+
+The front-end of our app is implemented using Swift. The backend blocks, as presented in the flow diagram above, are implemented using the Python Flask framework. Included in these are the Inventory Handler, the Recipe Recommender Handler, the Image Scan handler, and the Receipt Scan handler. We will be using two 3rd party APIs: The Tesseract and Google Cloud Vision APIs. Finally, we will be developing the Recipe Recommender API using the scikit-learn and numpy libraries.
+
+## Inventory Handler
+The Inventory Handler is the core of our app. It communicates with our PostgreSQL inventory database as to what grocery items the user currently owns, and returns the information to the frontend inventory view. Any manual additions, removals, and updates of any items alter the database using GET and POST requests, as specified in our APIs and Controllers page.
+
+## Recipe Recommender Handler
+The Recipe Recommender Handler provides the framework for finding recipes provided ingredients that are specified by the user. The user is able to select ingredients, either manually or through the Image Scan handler, and the Recipe Recommender API endpoint is given this input as an array of strings. We use the [What's Cooking Recipe Recommendation System](https://github.com/jackmleitch/Whatscooking-), which provides a send_recs function. The ingredients are passed into the [send_recs function](https://github.com/florahon/441-featurenotabug/blob/1dc8bc3e2bd749a2b7e7dfe0393c1d0978a2f2a1/fridgeview/app/views.py#L150), and it returns a list of recipes, which are then passed back to the frontend to be displayed on screen.
+
+## Receipt Scan Handler
+The Receipt Scan Handler allows the user to use their device camera, take a photo of their receipt, and receive a list of the ingredients obtained from the receipt via OCR. We pass the image to our [scanreceipt API endpoint](https://github.com/florahon/441-featurenotabug/blob/1dc8bc3e2bd749a2b7e7dfe0393c1d0978a2f2a1/fridgeview/app/views.py#L161), which then communicates with the [Tesseract API](https://github.com/tesseract-ocr/tesseract). The Tesseract API contains an image_to_string function, which processes the receipt image and returns all the items as a string. The receipt handler then loops through the string to obtain only purchased items, removing prices and labels [(Link)](https://github.com/florahon/441-featurenotabug/blob/1dc8bc3e2bd749a2b7e7dfe0393c1d0978a2f2a1/fridgeview/app/views.py#L173). We then use the WordNet database's food list to remove any non-food items from the receipt [(Link)](https://github.com/florahon/441-featurenotabug/blob/1dc8bc3e2bd749a2b7e7dfe0393c1d0978a2f2a1/fridgeview/app/views.py#L194). The processed list of receipt items is then returned back to the frontend, where the user can choose to add these items to their inventory via the Inventory Handler.
+
+## Image Scan Handler
+The Image Scan Handler allows the user to use their device camera to take photos of food items, either for adding to their inventory, or for finding recipe recommendations based on the objects in the photo. For both functions, the frontend communicates with only one API endpoint, the [scanimage endpoint](https://github.com/florahon/441-featurenotabug/blob/1dc8bc3e2bd749a2b7e7dfe0393c1d0978a2f2a1/fridgeview/app/views.py#L217). To accomplish image recognition, we use the [Google Cloud Vision API](https://cloud.google.com/vision/docs/reference/rpc/). We use their label detection in order to create a list of items in the photo [(Link)](https://github.com/florahon/441-featurenotabug/blob/1dc8bc3e2bd749a2b7e7dfe0393c1d0978a2f2a1/fridgeview/app/views.py#L237), then once again, use a WordNet food names list to prune any non-food items that may have shown up in the image and the labels list [(Link)](https://github.com/florahon/441-featurenotabug/blob/1dc8bc3e2bd749a2b7e7dfe0393c1d0978a2f2a1/fridgeview/app/views.py#L246). Duplicates are combined such that the results have only one label and their quantity in the photo (https://github.com/florahon/441-featurenotabug/blob/1dc8bc3e2bd749a2b7e7dfe0393c1d0978a2f2a1/fridgeview/app/views.py#L254). These results are then passed to either the Inventory Handler or the Recipe Recommender Handler, based on the purpose and context in which the Image Scan Handler was called.
+
