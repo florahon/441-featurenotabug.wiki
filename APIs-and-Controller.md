@@ -27,7 +27,7 @@ Documentation of frontend-to-backend API endpoints
 
 ## API Routes
 
-**GET /users/<user_url_slug>/getinventory/**
+**GET /users/getinventory/**
  * retrieves the inventory for a specific user
  * returns users inventory items ordered by date
 
