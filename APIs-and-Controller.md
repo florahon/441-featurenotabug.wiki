@@ -17,8 +17,8 @@
 **POST [/removeitem/](https://github.com/florahon/441-featurenotabug/blob/1dc8bc3e2bd749a2b7e7dfe0393c1d0978a2f2a1/fridgeview/app/views.py#L90)**
  * removes specific item from inventory by name and date added
  * request fields:
-       * name - name of the item
-       * dateadded - date that the item was added to the database
+      * name - name of the item
+      * dateadded - date that the item was added to the database
 
 **POST [/updateitem/](https://github.com/florahon/441-featurenotabug/blob/1dc8bc3e2bd749a2b7e7dfe0393c1d0978a2f2a1/fridgeview/app/views.py#L113)**
  * update specific item in inventory
