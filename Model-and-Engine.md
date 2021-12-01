@@ -2,7 +2,7 @@
 ![](https://user-images.githubusercontent.com/67719895/135775421-787c4c6c-ea8d-4800-9827-9bd23ac9e77d.jpeg)
 
 # Engine Architecture
-![](https://user-images.githubusercontent.com/53071155/135774575-1dadb41a-1902-43f1-8ac5-f468a84593b8.png)
+![](https://user-images.githubusercontent.com/53071155/144157285-ba530fb8-696e-47bb-98aa-1d91e798743c.png)
 
 The front-end of our app is implemented using Swift. The backend blocks, as presented in the flow diagram above, are implemented using the Python Flask framework. Included in these are the Inventory Handler, the Recipe Recommender Handler, the Image Scan handler, and the Receipt Scan handler. We will be using two 3rd party APIs: The Tesseract and Google Cloud Vision APIs. Finally, we will be developing the Recipe Recommender API using the scikit-learn and numpy libraries.
 
