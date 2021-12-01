@@ -10,5 +10,5 @@ Worked with storyboard to create frontend user interface, created views and fron
 ## **Gabriel Severance**
 Proposed the idea for fridgeview, worked on app concept and design for UI features, researched language processing solutions for the receipt scanner on the backend, and helped with the inventory view for recipe recommendations.
 
-## **Akash Bejarano**
-Completed push notification functionality that corresponds with the suggested averaged expiration dates for items in the inventory, as well as camera access for future receipt scanning and image recognition.
+## **Akash Agrawal Bejarano**
+Worked with the storyboard to create the frontend user interface. Created views and frontend functionally for the grocery list page, menu taskbar with different landing pages, suggested average expiration date, created local notification functionality corresponding with the suggested average expiration dates for items in inventory, as well as camera access for future receipt scanning and image recognition.
