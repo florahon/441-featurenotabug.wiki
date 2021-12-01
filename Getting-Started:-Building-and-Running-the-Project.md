@@ -2,7 +2,7 @@
 1. Clone the Github repo to get a local copy on your mac `git clone https://github.com/florahon/441-featurenotabug.git`.
 2. Navigate through the downloaded repository to open the project in Xcode: `441-featurenotabug/fridgeview frontend/FridgeView.xcworkspace`.
 3. Connect your iOS device to your computer with your USB charger and select your device (should be at the top) in the list of build devices.
-4. Use self-signed certificate to allow functionality within device:
+4. Use self-signed certificate to allow functionality within device (retrace steps to remove certificate):
    
      a) Navigate to `441-featurenotabug/fridgeview` to find `selfsigned.crt`.
 
