@@ -24,7 +24,7 @@
 
      j) Go to `Settings > General > About > Certificate Trust Settings`.
 
-     k) Slide the toggle button next to `YOUR_SERVER_IP` to enable full trust of your self-signed certificate.
+     k) Slide the toggle button next to `SERVER_IP` to enable full trust of your self-signed certificate.
 
 5. Now that your iOS device trusts your self-signed certificate, unlock your device, press `build`, and the app should start launch.
 
