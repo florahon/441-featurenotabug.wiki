@@ -1,5 +1,5 @@
 ## **Sidney Meade**
-Partook in initial research and documentation for SDKs to be used throughout the course of the project, completed image recognition through the google vision app for recipe recommendations and adding items to the main inventory, created and trained a recipe recommender with a smaller dataset with self populated information, completed receipt scanner functionality on the backend.
+Conducted initial research and documentation for SDKs to be used throughout the course of the project, completed image recognition through the google vision app for recipe recommendations and adding items to the main inventory, created and trained a recipe recommender with a smaller dataset with self populated information, completed receipt scanner functionality on the backend.
 
 ## **Flora Hon**
 Formulated and updated user interface designs. Set up the backend server AWS instance, set up installations (both web server and project environment), created database tables, virtual environment, inventory handler API routes and documentation.
