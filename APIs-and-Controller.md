@@ -31,26 +31,13 @@
 
 **GET [/getrecipes/](https://github.com/florahon/441-featurenotabug/blob/1dc8bc3e2bd749a2b7e7dfe0393c1d0978a2f2a1/fridgeview/app/views.py#L140)**
  * determines recipes for a given set of ingredients
- * utilizes What's Cooking recipe recommendation system, passes ingredients into send_recs function to find recipes
- * request fields:
-      * ingredients: list of ingredients to be used in the recipe
- * response fields:
-      * recipe:
-           * "0": "name of recipe 0"
-           * "1": "name of recipe 1"
-           * etc.
-      * ingredients:
-           * "0": "ingredients of recipe 0 in CSV format"
-           * "1": "ingredients of recipe 0 in CSV format"
-           * etc.
-      * score:
-           * "0": "recommendation score of recipe 0"
-           * "1": "recommendation score of recipe 1"
-           * etc.
-      * url:
-           * "0": "URL for recipe 0"
-           * "1": "URL for recipe 1"
-           * etc.
+ * utilizes [spoonacular recipe recommendation system](https://spoonacular.com/food-api)
+ * makes first GET request to spoonacular findByIngredients endpoint
+      * request fields: ingredients as strings
+      * response: recipe names as strings
+ * makes second GET request to spoonacular informationBulk endpoint
+      * request fields: all recipe IDs from previous spoonacular response
+      * response: corresponding URLs for recipes
 
 **GET [/scanreceipt/](https://github.com/florahon/441-featurenotabug/blob/1dc8bc3e2bd749a2b7e7dfe0393c1d0978a2f2a1/fridgeview/app/views.py#L161)**
  * scans receipt using OCR to determine items the user has bought
