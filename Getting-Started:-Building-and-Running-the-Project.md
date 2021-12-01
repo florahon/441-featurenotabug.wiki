@@ -4,27 +4,27 @@
 3. Connect your iOS device to your computer with your USB charger and select your device (should be at the top) in the list of build devices.
 4. Use self-signed certificate to allow functionality within device:
    
-   a) Navigate to `441-featurenotabug/fridgeview` to find `selfsigned.crt`.
+     a) Navigate to `441-featurenotabug/fridgeview` to find `selfsigned.crt`.
 
-   b) Airdrop `selfsigned.crt` to your iOS device.
+     b) Airdrop `selfsigned.crt` to your iOS device.
 
-   c) Go to `Settings > General > VPN & Device Management` and tap on the profile with your YOUR_SERVER_IP.
+     c) Go to `Settings > General > VPN & Device Management` and tap on the profile with your YOUR_SERVER_IP.
 
-   d) At the upper right corner of the screen, tap `Install`.
+     d) At the upper right corner of the screen, tap `Install`.
 
-   e) Enter your passcode.
+     e) Enter your passcode.
 
-   f) Tap `Install` at the upper right corner of the screen again.
+     f) Tap `Install` at the upper right corner of the screen again.
    
-   g) And tap the somewhat dimmed out `Install` button.
+     g) And tap the somewhat dimmed out `Install` button.
 
-   h) Tap `Done` on the upper right corner of screen.
+     h) Tap `Done` on the upper right corner of screen.
 
-   i) Go back to `Settings > General`.
+     i) Go back to `Settings > General`.
 
-   j) Go to `Settings > General > About > Certificate Trust Settings`.
+     j) Go to `Settings > General > About > Certificate Trust Settings`.
 
-   k) Slide the toggle button next to `YOUR_SERVER_IP` to enable full trust of your self-signed certificate.
+     k) Slide the toggle button next to `YOUR_SERVER_IP` to enable full trust of your self-signed certificate.
 
 5. Now that your iOS device trusts your self-signed certificate, unlock your device, press `build`, and the app should start launch.
 
