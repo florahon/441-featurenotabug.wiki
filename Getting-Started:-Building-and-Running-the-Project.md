@@ -43,7 +43,7 @@
         `export GOOGLE_APPLICATION_CREDENTIALS="KEY_PATH"` where "KEY_PATH" is the path of the key you moved to the backend.
 
      d) Run `pip install --upgrade google-cloud-vision` in the virtual environment
-3. Set up the server to use the Rapid API for receipt scanning
+3. Set up the server to use the Rapid API for recipe recommendation
      
      Note: The API is not free, but is cheap. If you would like to borrow one for small-scale use, email me: sidmeade@umich.edu
 
