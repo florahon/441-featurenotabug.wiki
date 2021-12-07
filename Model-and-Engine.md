@@ -2,7 +2,7 @@
 ![](https://user-images.githubusercontent.com/67719895/135775421-787c4c6c-ea8d-4800-9827-9bd23ac9e77d.jpeg)
 
 # Engine Architecture
-![](https://user-images.githubusercontent.com/53071155/144157285-ba530fb8-696e-47bb-98aa-1d91e798743c.png)
+![](https://user-images.githubusercontent.com/53071155/144971812-a910aac1-731b-4b09-b22e-bb6efa52531c.jpeg)
 
 The front-end of our app is implemented using Swift. The backend blocks, as presented in the flow diagram above, are implemented using the Python Flask framework. Included in these are the [Recipe Recommender Handler](https://github.com/florahon/441-featurenotabug/blob/1dc8bc3e2bd749a2b7e7dfe0393c1d0978a2f2a1/fridgeview/app/views.py#:~:text=def%20getrecipes(request)%3A), the [Image Scan handler](https://github.com/florahon/441-featurenotabug/blob/1dc8bc3e2bd749a2b7e7dfe0393c1d0978a2f2a1/fridgeview/app/views.py#:~:text=def%20scanimage(request)%3A), and the [Receipt Scan handler](https://github.com/florahon/441-featurenotabug/blob/1dc8bc3e2bd749a2b7e7dfe0393c1d0978a2f2a1/fridgeview/app/views.py#:~:text=def%20scanreceipt(request)%3A). We will be using two 3rd party APIs: The Tesseract and Google Cloud Vision APIs. Finally, we will be developing the Recipe Recommender API using the scikit-learn and numpy libraries.
 
