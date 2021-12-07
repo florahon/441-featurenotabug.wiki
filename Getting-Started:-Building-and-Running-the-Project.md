@@ -32,17 +32,36 @@
 
 1. Since the cloned repository contains the backend code, the only thing you must do is obtain API keys and run the application on your backend server. Since backend server setup instructions are setup in Lab 0, the documentation will skip these steps.
 2. Set up the server to use Google Cloud Vision API:
+
+     Note: The API is not free, but is cheap. If you would like to borrow one for small-scale use, email me: sidmeade@umich.edu
      
      a) Follow the instructions [here](https://cloud.google.com/vision/docs/setup)
      
-     b) Once you have created a google project and key, move the key to your backend server and activate the virtual environment
+     b) Once you have created a Google project and key, move the key to your backend server and activate the virtual environment
 
      c) Create a new environment variable which links to the key you created in the previous step:
         `export GOOGLE_APPLICATION_CREDENTIALS="KEY_PATH"` where "KEY_PATH" is the path of the key you moved to the backend.
 
      d) Run `pip install --upgrade google-cloud-vision` in the virtual environment
 3. Set up the server to use the Rapid API for receipt scanning
+     
+     Note: The API is not free, but is cheap. If you would like to borrow one for small-scale use, email me: sidmeade@umich.edu
 
+     a) Create an account at [RapidAPI](https://rapidapi.com/)
+
+     b) Once you have signed up and verified your account navigate to the [Recipe - Food - Nutrition API](https://rapidapi.com/spoonacular/api/recipe-food-nutrition/)
+
+     c) Navigate to the `Pricing` section using the navigation bar toward the top of the page.
+
+     d) Hit the `Select Context` button, then select your account
+
+     e) Subscribe to the Basic option and enter payment method
+
+     f) Once subscribed, head back to the endpoints section and copy the X-RapidAPI-Key under Header Parameters in the middle scroll down section.
+
+     g) Create a file named `.env` in the app folder, which can be found in the fridgeview folder.
+     
+     h) Put the following in the .env file `RAPID_API_KEY=YOUR_API_KEY_HERE` replacing YOUR_API_KEY_HERE with the value copied in f).
 
 ## Expected 3rd Party Dependencies
 * flask
