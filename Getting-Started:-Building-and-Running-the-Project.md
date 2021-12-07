@@ -32,7 +32,13 @@
 
 1. Since the cloned repository contains the backend code, the only thing you must do is obtain API keys and run the application on your backend server. Since backend server setup instructions are setup in Lab 0, the documentation will skip these steps.
 2. Set up the server to use Google Cloud Vision API:
-     a) 
+     a) Follow the instructions [here](https://cloud.google.com/vision/docs/setup)
+     b) Once you have created a google project and key, move the key to your backend server and activate the virtual environment
+
+     c) Create a new environment variable which links to the key you created in the previous step:
+        `export GOOGLE_APPLICATION_CREDENTIALS="KEY_PATH"` where "KEY_PATH" is the path of the key you moved to the backend.
+3. Set up the server to use the Rapid API for receipt scanning
+
 
 ## Expected 3rd Party Dependencies
 * flask
