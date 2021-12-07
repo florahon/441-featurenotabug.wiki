@@ -28,7 +28,11 @@
 
 5. Now that your iOS device trusts your self-signed certificate, unlock your device, press `build`, and the app should start launch.
 
-## Running FridgeView backend 
+## Running FridgeView Backend 
+
+1. Since the cloned repository contains the backend code, the only thing you must do is obtain API keys and run the application on your backend server. Since backend server setup instructions are setup in Lab 0, the documentation will skip these steps.
+2. Set up the server to use Google Cloud Vision API:
+     a) 
 
 ## Expected 3rd Party Dependencies
 * flask
