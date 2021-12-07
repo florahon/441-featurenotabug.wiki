@@ -1,34 +1,5 @@
 ## API Routes
 
-**GET [/users/getinventory/](https://github.com/florahon/441-featurenotabug/blob/1dc8bc3e2bd749a2b7e7dfe0393c1d0978a2f2a1/fridgeview/app/views.py#L30)**
- * retrieves the inventory for a specific user
- * returns all inventory items ordered by date
- * contains item information such as object type, category, expiration date, input date, and quantity
-
-**POST [/additem/](https://github.com/florahon/441-featurenotabug/blob/1dc8bc3e2bd749a2b7e7dfe0393c1d0978a2f2a1/fridgeview/app/views.py#L54)**
- * adds a grocery item to inventory
- * request fields:
-      * name - name of the item
-      * category - type of food item (vegetable, fruit, etc.)
-      * expiration - date the item expires
-      * quantity - quantity of the item
-      * image (optional) - image of the item
-
-**POST [/removeitem/](https://github.com/florahon/441-featurenotabug/blob/1dc8bc3e2bd749a2b7e7dfe0393c1d0978a2f2a1/fridgeview/app/views.py#L90)**
- * removes specific item from inventory by name and date added
- * request fields:
-      * name - name of the item
-      * dateadded - date that the item was added to the database
-
-**POST [/updateitem/](https://github.com/florahon/441-featurenotabug/blob/1dc8bc3e2bd749a2b7e7dfe0393c1d0978a2f2a1/fridgeview/app/views.py#L113)**
- * update specific item in inventory
- * request fields:
-      * name - updated name of the item
-      * dateadded - updated date added for the item
-      * category - updated category of the item
-      * expiration - updated expiration date of the item
-      * quantity - updated quantity of the item
-
 **GET [/getrecipes/](https://github.com/florahon/441-featurenotabug/blob/1dc8bc3e2bd749a2b7e7dfe0393c1d0978a2f2a1/fridgeview/app/views.py#L140)**
  * determines recipes for a given set of ingredients
  * utilizes [spoonacular recipe recommendation system](https://spoonacular.com/food-api)
