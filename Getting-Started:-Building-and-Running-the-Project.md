@@ -63,6 +63,19 @@
      
      h) Put the following in the .env file `RAPID_API_KEY=YOUR_API_KEY_HERE` replacing YOUR_API_KEY_HERE with the value copied in f).
 
+4. Set up the server to use Taggun for receipt scanning
+
+     Note: The API has a free trial feature, and is otherwise cheap. If you would like to borrow one for small-scale use, email me: sidmeade@umich.edu
+
+     a) Navigate to [Taggun](https://www.taggun.io/)
+
+     b) Hit `Sign up for Free`, then enter an email address and hit `Register`. Enter all relevant information into the form and then enter payment info when prompted.
+
+     c) Taggun will then email you a "Welcome" email which will contain your API key. Copy this.
+
+     d) Add the following to the `.env` file you created in step 3: `TAGGUN_API_KEY=YOUR_TAGGUN_API_KEY` replacing `YOUR_TAGGUN_API_KEY` with the API key you copied in part c).
+
+
 ## Expected 3rd Party Dependencies
 * flask
 * Google Cloud Vision API
