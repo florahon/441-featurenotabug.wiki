@@ -39,3 +39,8 @@
  * used for processing and recognizing images of food, for either recipe recommendations or adding to inventory
  * pass in image using their label_detection function
  * returns found labels of potential items recognized in the image
+
+**[Taggun](https://www.taggun.io/)**
+ * OCR Rest API geared specifically for reading text from receipts
+ * Send an image to the API directly as a JPG image
+ * Returns a response containing text read from the receipt
