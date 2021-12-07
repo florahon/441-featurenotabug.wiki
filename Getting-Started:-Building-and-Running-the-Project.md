@@ -32,7 +32,9 @@
 
 1. Since the cloned repository contains the backend code, the only thing you must do is obtain API keys and run the application on your backend server. Since backend server setup instructions are setup in Lab 0, the documentation will skip these steps.
 2. Set up the server to use Google Cloud Vision API:
+     
      a) Follow the instructions [here](https://cloud.google.com/vision/docs/setup)
+     
      b) Once you have created a google project and key, move the key to your backend server and activate the virtual environment
 
      c) Create a new environment variable which links to the key you created in the previous step:
