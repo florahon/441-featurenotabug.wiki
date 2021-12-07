@@ -31,10 +31,9 @@
 
  ## Other SDKs
 
-**[Tesseract API](https://github.com/tesseract-ocr/tesseract)**
- * OCR engine which we use for language processing of receipt to inventory items
- * takes in images via an image_to_string function
- * image_to_string returns string of processed words from image
+**[Recipe - Food - Nutrition](https://rapidapi.com/spoonacular/api/recipe-food-nutrition/pricing)**
+ * Multi-purpose food and nutrition API that includes OCR
+ * Send receipt image directly to API, which returns receipt text back
 
 **[Google Cloud Vision API](https://cloud.google.com/vision/docs/reference/rpc/)**
  * used for processing and recognizing images of food, for either recipe recommendations or adding to inventory
