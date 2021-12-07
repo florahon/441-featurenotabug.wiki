@@ -1,4 +1,4 @@
-## Running Fridgeview
+## Running Fridgeview Frontend
 1. Clone the Github repo to get a local copy on your mac `git clone https://github.com/florahon/441-featurenotabug.git`.
 2. Navigate through the downloaded repository to open the project in Xcode: `441-featurenotabug/fridgeview frontend/FridgeView.xcworkspace`.
 3. Connect your iOS device to your computer with your USB charger and select your device (should be at the top) in the list of build devices.
@@ -28,7 +28,7 @@
 
 5. Now that your iOS device trusts your self-signed certificate, unlock your device, press `build`, and the app should start launch.
 
-
+## Running FridgeView backend 
 
 ## Expected 3rd Party Dependencies
 * flask
