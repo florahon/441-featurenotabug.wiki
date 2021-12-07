@@ -39,6 +39,8 @@
 
      c) Create a new environment variable which links to the key you created in the previous step:
         `export GOOGLE_APPLICATION_CREDENTIALS="KEY_PATH"` where "KEY_PATH" is the path of the key you moved to the backend.
+
+     d) Run `pip install --upgrade google-cloud-vision` in the virtual environment
 3. Set up the server to use the Rapid API for receipt scanning
 
 
