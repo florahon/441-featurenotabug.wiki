@@ -1,5 +1,4 @@
 # Table of Contents:
-### [Team Roster](https://github.com/florahon/441-featurenotabug/wiki/4.-Team-Roster)
 
 ### [Getting Started](https://github.com/florahon/441-featurenotabug/wiki/0.-Getting-Started:-Building-and-Running-the-Project)
 
@@ -9,3 +8,4 @@
 
 ### [View UI/UX](https://github.com/florahon/441-featurenotabug/wiki/3.-View-UI-UX)
 
+### [Team Roster](https://github.com/florahon/441-featurenotabug/wiki/4.-Team-Roster)
